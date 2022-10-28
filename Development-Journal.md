@@ -39,7 +39,7 @@
 - Looked at various software options and made table of pros/cons
 - TODO: Insert table below
 
-# 10/12/2022
+# 10/14/2022
 - Chose Tauri, React, and Typescript as tech stack
 - Created initial project and pushed it to GitHub
 - Tried to verify equations were correct, was not successful
@@ -49,5 +49,5 @@
 - TODO: Insert excel table below
 - Created first design in Figma
 
-# 10/29/2022
+# 10/28/2022
 
