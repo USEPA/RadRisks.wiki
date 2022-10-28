@@ -25,7 +25,7 @@
 - Can hit enter to exit at some stages but not others
 - Have to close and reopen the program to run a different radionuclide
 
-### Possible Added Features:
+### Possible Added Features
 - Dropdown menu combined with search autocomplete for radionuclides
 - A way to see your previous input history and bring those up again instead of having to recalculate
 - Selecting multiple outputs to create a report
