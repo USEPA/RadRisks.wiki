@@ -1,1 +1,1 @@
-# Test
+RadRisk's calculations are based off a combination of cancer risk coefficients, usage functions, and survival functions.
