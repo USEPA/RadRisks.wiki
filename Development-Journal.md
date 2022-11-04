@@ -52,3 +52,5 @@
 # 10/28/2022
 - Reviewed designs and chose one to implement going forward
 
+# 11/4/2022
+- Planned project timeline and milestones
