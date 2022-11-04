@@ -50,4 +50,5 @@
 - Created first design in Figma
 
 # 10/28/2022
+- Reviewed designs and chose one to implement going forward
 
