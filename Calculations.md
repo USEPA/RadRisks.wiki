@@ -1,1 +1,1 @@
-RadRisk's calculations are based off a combination of cancer risk coefficients, usage functions, and survival functions.
+RadRisk's calculations are based off a combination of cancer risk coefficients, usage functions, and survival functions.![](https://i.gyazo.com/bcda4e92bb84c284812e583cf81a36d7.png)
