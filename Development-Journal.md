@@ -50,7 +50,10 @@
 - Created first design in Figma
 
 # 10/28/2022
-- Reviewed designs and chose one to implement going forward
+- Reviewed different initial designs and chose one to iterate on going forward
 
 # 11/4/2022
 - Planned project timeline and milestones
+
+# 11/18/2022
+- 
