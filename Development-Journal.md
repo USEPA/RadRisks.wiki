@@ -59,4 +59,3 @@
 - **Questions:**
 - Usage function data is from 1997, what is the process of updating it?
 - Are the titles for the data menu tabs good?
-- How to stay on top of documentation?
