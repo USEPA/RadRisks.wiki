@@ -1,1 +1,19 @@
-RadRisks is
+RadRisks is a computer program that estimates radiogenic cancer risks by tabulating the lifetime risk per unit intake by inhalation or ingestion for a specific radionuclide and period of chronic intake.
+
+It builds off [RiskTab](https://www.epa.gov/radiation/tools-calculating-radiation-dose-and-risk), a previous program created in 2012 that had the same goal. RadRisks updates RiskTab with a new and interactive GUI and several additional features.
+
+# Features
+- Calculating risk
+- Autocomplete dropdown menus to search and input radionuclides
+- View and quickly recalculate previous risk calculations
+- View input data used in the risk calculations
+- Multiple export file formats
+- Program customization
+- Cross-platform compatibility
+
+# Tech Stack
+- [Tauri](https://tauri.app/)
+- [React](https://react.dev/)
+- [TypeScript](https://www.typescriptlang.org/)
+- [Rust](https://www.rust-lang.org/)
+- [Tailwind CSS](https://tailwindcss.com/)
