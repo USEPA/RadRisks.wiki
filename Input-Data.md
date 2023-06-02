@@ -8,4 +8,4 @@ For example, the encoded inhalation esophagus risk coefficients for Ac-224 fast 
 This general flow can be used to update the risk coefficient data used by RadRisks:
 1. Convert the risk coefficients for the chosen intake method, radionuclide, absorption type, and cancer to JSON format.
 2. Use serde_json (I used [from_str](https://docs.rs/serde_json/latest/serde_json/fn.from_str.html)) to convert the json to a Rust HashMap<String, [f32;6]>.
-3. Use bincode's [serialize_into](https://docs.rs/bincode/latest/bincode/fn.serialize_into.html) to write the new risk coefficients to a file, replacing the previous file if there is one.
+3. Use bincode's [serialize_into](https://docs.rs/bincode/latest/bincode/fn.serialize_into.html) to write the new risk coefficients to a file using the same conventions as stated above, replacing the previous file if there is one.
