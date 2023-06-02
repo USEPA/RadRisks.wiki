@@ -1,4 +1,5 @@
 RadRisk's calculations are based off a combination of cancer risk coefficients, usage function data, and survival function data, as seen in the flow below.
+
 ![](https://i.gyazo.com/bcda4e92bb84c284812e583cf81a36d7.png)
 
 # Math
