@@ -2,6 +2,8 @@ RadRisks is a computer program that estimates radiogenic cancer risks by tabulat
 
 It builds off [RiskTab](https://www.epa.gov/radiation/tools-calculating-radiation-dose-and-risk), a previous program created in 2012 that had the same goal. RadRisks updates RiskTab with a new and interactive GUI and several additional features.
 
+The RadRisks project was initiated as part of the 2022-2023 [VSFS Internship](https://vsfs.state.gov/) by the Center for Science and Technology at the EPA's Office of Air and Radiation, and it was carried out by intern Ben Nguyen and mentor David Borrego.
+
 # Features
 - Calculating risk
 - Autocomplete dropdown menus to search and input radionuclides
